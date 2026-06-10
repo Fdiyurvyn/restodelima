@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resto Delima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">🍽️ Resto Delima</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero" id="home">
+            <h1>Selamat Datang di Resto Delima</h1>
+            <p>Hidangan Lezat dengan Cita Rasa Nusantara</p>
+            <button onclick="pesanSekarang()">Pesan Sekarang</button>
+        </section>
+    </header>
+
+    <section class="tentang" id="tentang">
+        <h2>Tentang Kami</h2>
+        <p>
+            Resto Delima adalah restoran keluarga yang menyajikan
+            berbagai hidangan khas Indonesia dengan bahan berkualitas
+            dan pelayanan terbaik.
+        </p>
+
+        <div class="owner">
+            <h3>Pemilik Restoran</h3>
+            <p><strong>Budi Prasetyo</strong></p>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Menu Favorit</h2>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <h3>Nasi Goreng Spesial</h3>
+                <p>Rp 25.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Ayam Bakar Delima</h3>
+                <p>Rp 35.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Sate Ayam</h3>
+                <p>Rp 30.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Es Teh Manis</h3>
+                <p>Rp 8.000</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="kontak" id="kontak">
+        <h2>Hubungi Kami</h2>
+
+        <form id="contactForm">
+
+            <input type="text" placeholder="Nama Anda" required>
+
+            <input type="email" placeholder="Email Anda" required>
+
+            <textarea placeholder="Pesan Anda"></textarea>
+
+            <button type="submit">Kirim</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Resto Delima | Pemilik: Budi Prasetyo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
